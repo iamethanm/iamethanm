@@ -1,34 +1,27 @@
-# Guoyang Mao
+# Guoyang (Ethan) Mao
 
-I'm a third-year Computer Science and Mathematics student at the University of Toronto, St. George, and a member of the Arts & Science Internship Program (ASIP).
+Third-year Computer Science and Mathematics student at the University of Toronto, St. George. ASIP · Expected graduation in April 2029.
 
-I'm interested in backend engineering, AI applications, and the evaluation of AI coding agents.
+I'm looking for a **Summer 2027 software engineering internship**, ideally four months on a backend team. I'm open to relocating internationally.
 
-Currently seeking **Summer 2027 software and AI engineering internships in Canada**.
+## TravelPath
 
-## Projects
+**Java · JSON** · Sep – Dec 2025 · Team of five
 
-### Personal AI OS
-**Python · SQLite | Private**
+I implemented itinerary saving and trip history retrieval in Java. My teammates and I agreed on a shared JSON format and worked together on persistence.
 
-A personal AI assistant designed to organize academic workflows, synchronize course materials, and support study planning.
+My unit tests cover missing and malformed dates. For a trip with no stops, I checked that the app uses a fallback for both the origin and the destination.
 
-I lead requirements design, workflow development, and acceptance testing, with a focus on data integrity, duplicate detection, and recovery from failed operations. Development is assisted by Claude Code and OpenAI Codex.
+## Personal AI OS
 
-### TravelPath
-**Java · JSON | Team project**
+**Python · SQLite** · Oct 2026 – present · Private
 
-A travel planning application developed by a five-person team.
+I use this app to plan study sessions. I specified a rule-based document import that keeps the source page and supporting text for human review before saving each item.
 
-I implemented itinerary saving, trip history retrieval, and JSON persistence, and contributed to testing and integration.
+I define acceptance criteria and review automated test results. One check is whether retrying an interrupted import creates duplicates.
 
-## Currently Exploring
+Claude Code writes most of the code. I use OpenAI Codex for review.
 
-- AI agent evaluation and automated code review
-- Backend development and database systems
-- Data structures and algorithms
+I'd like to study how to evaluate bug fixes proposed by AI coding agents.
 
-## Technical Skills
-
-- Languages: Java, Python, SQL, R
-- Tools: Git, GitHub, SQLite, Claude Code, OpenAI Codex
+[Find me on LinkedIn](https://www.linkedin.com/in/guoyang-mao/)
